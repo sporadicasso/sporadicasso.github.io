@@ -1,4 +1,4 @@
-"Un grand arbre, contrairement à ce que l'on croit souvent, ne représente pas une formidable masse de tissu vivant ; le bois qui constitue l'essentiel de la masse - s'il s'agit d'un arbre à cambium - est un matériau mort, seulement recouvert d'une pellicule vivante qui porte de fines racines vers le bas, du liège au milieu et des feuilles vers le haut."
+_"Un grand arbre, contrairement à ce que l'on croit souvent, ne représente pas une formidable masse de tissu vivant ; le bois qui constitue l'essentiel de la masse - s'il s'agit d'un arbre à cambium - est un matériau mort, seulement recouvert d'une pellicule vivante qui porte de fines racines vers le bas, du liège au milieu et des feuilles vers le haut."_
 
 Aujourd'hui, le bois de quelque 3000 milliards d'arbres, dont plus de 15 milliards sont abattus chaque année, représente environ 60 % de la masse totale de tous les organismes vivants sur Terre, soit quelque 300 milliards de tonne de carbone.
   

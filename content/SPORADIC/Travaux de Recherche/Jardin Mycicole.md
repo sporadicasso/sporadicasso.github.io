@@ -64,7 +64,7 @@ De manière similaire aux légumineuses (anciennement les Crucifères, la famill
 | Ordre            | Tricholomatales    | Polyporales         | Agaricales                  | Tricholomatales         |
 | Famille          | Omphalotaceae      | Ganodermataceae     | Strophariaceae              | Pleurotus               |
 | Habitat          | Forêt              | Forêt               | Forêt                       | Forêt                   |
-# 2. Cultiver les champignons mycorhiziens**
+# II. Cultiver les champignons mycorhiziens**
 
 > [!error] MYCORHIZES
  > “Myco” vient du grec mukës, le champignon, et “rhize” de rhiza, la racine. Littéralement “champignon-racine”, la mycorhize désigne l'organe mixte entre un champignon filamenteux et une racine."
