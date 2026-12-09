@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics: null
   locale: fr-FR
-  baseUrl: mariahigelin.github.io/Sporadic
+  baseUrl: sporadicasso.github.io/Sporadic
   ignorePatterns:
     - private
     - templates
