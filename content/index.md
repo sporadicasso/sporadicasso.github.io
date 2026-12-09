@@ -9,7 +9,7 @@ title: Sporadic
 </ul>
 </details>
 
-<div class="hero"> <div class="hero-title">SPORADIC</div> <div class="hero-subtitle">association frugale et fongique</div> </div> <div class="intro"> <img class="intro-image" src="images/image-titre.png" alt="Illustration de SPORADIC"> <div class="intro-text">
+<div class="hero"> <div class="hero-title">SPORADIC</div> <div class="hero-subtitle">association frugale et fongique</div> </div> <div class="intro"> <img class="intro-image" src="/Users/maria/Sporadic/content/SPORADIC/images/Pasted image 20261101190622.png" alt="Illustration de SPORADIC"> <div class="intro-text">
 
 _Qui sommes nous?_
 
@@ -29,3 +29,6 @@ _*Mycophile donc: joie que les champignons soient, la surprise qu’ils existent
 <p>8 rue du pont d'Arras<br>65200 Bagnères-de-Bigorre</p>
 <p><a href="mailto:contact@sporadic.fr">contact@sporadic.fr</a></p>
 </footer>
+
+
+
