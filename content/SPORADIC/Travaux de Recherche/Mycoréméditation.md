@@ -10,7 +10,7 @@ En 2023, grâce au soutien du Mycological Innovations Challenge Grant de la [Foo
 Le coeur de notre protocole repose sur une méthode de **fermentation aérobie** [^1] qui prend en compte la gestion de l'eau et les microorganismes déjà présents sur la biomasse.
 À terme du recyclage effectif des déchets, nous avons produit en continu des champignons gourmets, extraits des composés médicinaux, du mycocompost, des briques de mycofiltration et du papier de polypore. 
 
-Nos techniques de myciculture ont trouvé des résonances hors du laboratoire dans le cadre de **recherche-action participative** au jardin partagé et à l'atelier du tiers-lieu EcoCycle et de YesWeFab, ainsi qu'à la Ferme de Manestrugeas, où se sont rencontrés des personnes d'horizons variés : société civile, paysan·ne·s, scientifiques.
+Nos techniques de myciculture ont trouvé des résonances hors du laboratoire dans le cadre de **recherche-action participative** au jardin partagé et à l'atelier du tiers-lieu EcoCycle et de YesWeFab, ainsi qu'à la Ferme de Manestrugeas, mêlant diverses personnes de la société civile, mais aussi paysan·ne·s et scientifiques.
 
 ## Une bifurcation de terrain
 
