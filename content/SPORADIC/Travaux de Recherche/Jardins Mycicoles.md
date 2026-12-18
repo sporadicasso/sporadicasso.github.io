@@ -33,9 +33,9 @@ Le bois est fait de **cellulose** (le « sucre » du bois) et de **lignine** (le
 
 ## Pour débuter : associer bois et champignons
 
-Une méthode simple consiste à associer intentionnellement des matières ligneuses (BRF, copeaux, bûches, paille) avec des espèces lignivores comestibles ou médicinales. **La culture en butte**[^2] (hügelkultur), qui consiste à enterrer des matériaux ligneux dans des tas de terre pour créer des lits surélevés, y est particulièrement adaptée, comme les plantations agroforestières[^1].
-
-Si les bûches sont enterrées près de l'horizon du sol, des champignons surgiront et ajouteront une culture riche en protéines. La biomasse ligneuse apporte aussi de l'eau, des nutriments et de la chaleur aux racines et au sol, et attire des insectes xylophages, puis les oiseaux et mammifères qui s'en nourrissent, etc. 
+Une méthode simple consiste à associer intentionnellement des matières ligneuses (BRF, copeaux, bûches, paille) avec des espèces lignivores comestibles ou médicinales. **La culture en butte**[^2] (hügelkultur), qui consiste à enterrer des matériaux ligneux dans des tas de terre pour créer des lits surélevés, y est particulièrement adaptée, comme les plantations agroforestières[^1]. Voici des exemples de planches réalisées durant nos interventions : 
+- [[Jardin d'Ecocycle]] ([[paysages micycole.pdf]]) 
+- à la [[ferme de manestrugeas.pdf]].
 
 > [!warning] Avant de se lancer
 > 
@@ -135,7 +135,7 @@ L'échange est simple : la plante donne **sucres et lipides** (que le champignon
 
 Environ 10 % des espèces ne forment pas de mycorhizes, surtout des plantes de milieux riches ou pionniers : **Brassicacées** (chou, colza, radis, moutarde, roquette), la plupart des **Chénopodioïdées** (betterave, blette, épinard, quinoa), **Caryophyllacées**, **Polygonacées** (le sarrasin, à demi), **lupins**.
 
-Pour un jardin : une succession trop riche en ces plantes **appauvrit l'inoculum** (les spores et filaments) laissé au sol, mais ne le met pas à zéro. On peut compenser par un couvert ou une culture hôte qui suit : dans un essai présenté en conférence, le maïs était d'autant mieux mycorhizé qu'il suivait des plantes hôtes (tournesol, avoine, maïs) plutôt qu'un chou. Un bon sujet de suivi dans un jardin.
+Pour un jardin : une succession trop riche en ces plantes **appauvrit l'inoculum** (les spores et filaments) laissé au sol. On peut compenser par un couvert ou une culture hôte qui suit : le maïs sera mieux mycorhizé en succession de plantes hôtes (tournesol, avoine, maïs) plutôt qu'un chou. Un bon sujet de suivi dans un jardin.
 
 ## Favoriser ses propres mycorhizes plutôt que d'en acheter
 
@@ -144,8 +144,8 @@ La culture des mycorhizes tient en quelques mots: **couverture maximale, perturb
 - **Diversifier les plantes** : chaque plante encourage ses propres champignons, et une plante qui a le choix trouve ses bons partenaires. Couverts permanents, intercultures, plantes spontanées.
 - **Perturber le sol le moins possible** : les filaments ne supportent pas d'être déchirés par le labour.
 - **Limiter l'engrais minéral soluble** : quand le phosphore est abondant, la plante « licencie » son champignon (la colonisation baisse, et le champignon devient un coût sans bénéfice). La matière organique, qui libère lentement, entretient mieux l'association. Le pesticide, lui, affaiblit le champignon.
-- **Choisir des variétés encore mycorhizables** : les variétés d'avant 1975 répondent plus souvent aux mycorhizes. Les variétés modernes ne sont pas fermées au champignon : elles poussent simplement très bien seules avec des engrais.
-- **Se méfier des inoculums du commerce** : selon l'intervenant, ils ne feraient rien dans environ 70 % des cas, les souches sont mal documentées, parfois exotiques, et la plante n'a pas le choix de son partenaire. La meilleure source reste **locale** : prélever un peu de sol de lisière ou de prairie saine, et nourrir ses propres champignons.
+- **Choisir des variétés encore mycorhizables** : les variétés d'avant 1975 répondent plus souvent aux mycorhizes. Les variétés modernes ne sont pas fermées au champignon : elles poussent simplement très bien seules avec des engrais...
+- **Se méfier des inoculums du commerce** : les souches sont souvent mal documentées, parfois exotiques, et la plante n'a pas le choix de son partenaire. La meilleure source reste **locale** : prélever un peu de sol de lisière ou de prairie saine, et nourrir ses propres champignons.
 
 ---
 
@@ -161,12 +161,12 @@ Un verger-forêt mycicole combine arbres, couverts et lisières.
 
 **Hypothèses de terrain à tester**
 
-|Piste|Idée|Où on en est|
-|---|---|---|
-|**Lisière arbres fruitiers et vigne**|Relie le massif forestier (ECM) au monde ouvert (CMA) ; la forêt spontanée ne dépasse pas les arbres fruitiers (H. Coves)|Cohérent avec la distinction ECM / CMA, résultats à documenter|
-|**Eau via le bois mort et les champignons**|Les racines laissées en place transporteraient l'humidité condensée vers la parcelle|Hypothèse. Du transfert d'eau par ECM est documenté sur environ 1 m ([Warren et al., 2008](https://impact.ornl.gov/en/publications/hydraulic-redistribution-of-water-from-pinus-ponderosa-trees-to-s/)), mais pas ce scénario|
-|**Plantes et inoculums venus de milieux plus secs**|Sainfoin vivace de la Drôme et champignons adaptés à l'aridité (H. Coves)|Piste concrète pour anticiper le climat|
-|**Binôme mycorhizien + saprotrophe**|Le bois qui se décompose près des cultures amplifie la vie du sol|Plausible, au cœur d'un jardin mycicole|
+| Piste                                               | Idée                                                                                                            | Où on en est                                                                                                                                                                                                                  |
+| --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Lisière arbres fruitiers et vigne**               | Relie le massif forestier (ECM) au monde ouvert (CMA) ; la forêt spontanée ne dépasse pas les arbres fruitiers  | Cohérent avec la distinction ECM / CMA, résultats à documenter                                                                                                                                                                |
+| **Eau via le bois mort et les champignons**         | Les racines laissées en place transporteraient l'humidité condensée vers la parcelle                            | Hypothèse. Du transfert d'eau par ECM est documenté sur environ 1 m ([Warren et al., 2008](https://impact.ornl.gov/en/publications/hydraulic-redistribution-of-water-from-pinus-ponderosa-trees-to-s/)), mais pas ce scénario |
+| **Plantes et inoculums venus de milieux plus secs** | Sainfoin vivace de la Drôme et champignons adaptés à l'aridité (H. Coves)                                       | Piste concrète pour anticiper le climat                                                                                                                                                                                       |
+| **Binôme mycorhizien + saprotrophe**                | Le bois qui se décompose près des cultures amplifie la vie du sol                                               | Plausible, au cœur d'un jardin mycicole                                                                                                                                                                                       |
 
 ---
 
@@ -187,5 +187,3 @@ Un verger-forêt mycicole combine arbres, couverts et lisières.
 [Cliquer ici](https://www.youtube.com/watch?v=CsrLAOFjRZI) pour voir le développement d'un mycélium.
 
 [^1]: AGROFORÊT – AGROFORESTERIE _« Dans beaucoup de pays tropicaux, les agriculteurs savent regrouper autour de leurs villages toutes les plantes forestières qui leur sont utiles : arbres à bois ou à fruits, plantes alimentaires et médicinales, etc. L'ensemble, amélioré pendant des générations et occupant de vastes surfaces, devient une agroforêt, couvre les besoins de la population ; la vente d'une partie des récoltes donne accès aux circuits monétaires. »_ – Francis Hallé, _Plaidoyer pour l'arbre_, p. 199
-
-[^2]: > [!faq]- Paysages mycicoles > ![[paysages micycole.pdf]] ![[ferme de manestrugeas.pdf]]
