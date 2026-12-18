@@ -1,8 +1,11 @@
-> [!abstract] En bref
-> 
-> - Les champignons **lignivores** (saprotrophes) transforment le bois en humus, et peuvent en prime nous nourrir.
-> - Les champignons **mycorhiziens** s'associent aux racines et agrandissent le volume de sol exploré par la plante.
-> - Les uns et les autres se cultivent presque sans outils, à condition de savoir qui aime quoi.
+En bref: 
+- Les champignons **lignivores** (saprotrophes) transforment le bois en humus, et peuvent en prime nous nourrir.
+- Les champignons **mycorhiziens** s'associent aux racines et agrandissent le volume de sol exploré par la plante.
+ - Les uns et les autres se cultivent presque sans outils, à condition de savoir qui aime quoi.
+
+> [!soutenu] Soutenu par 
+> ![[ecocycle.png]] ![[FDVA.png]] ![[Nouvelle Aquitaine.png]]
+
 
 ---
 
@@ -51,7 +54,7 @@ Si les bûches sont enterrées près de l'horizon du sol, des champignons surgir
 
 ## Plantae × Fungi : en bonne compagnie
 
-Quelques associations décrites en permaculture (notamment chez Paul Stamets et Peter McCoy) :
+Quelques associations fonctionnelles en permaculture (notamment chez Paul Stamets et Peter McCoy) :
 
 - **Framboisier** _Rubus idaeus_ × **Reishi** _Ganoderma lucidum_
 - **Chanvre** _Cannabis sativa_ × **Pleurote** _Pleurotus spp._
@@ -103,8 +106,6 @@ Les mycorhizes se répartissent en deux grandes familles, qui n'ont ni les même
 |Se voient ?|Oui : ce sont les champignons que l'on mange (cèpes, girolles, truffes)|Non : ils ne font pas de champignons visibles|
 |Cultivables ?|**Non** en substrat : ils ont besoin de l'arbre. On cultive des **arbres inoculés** (truffiers)|Oui, indirectement, en cultivant des plantes hôtes|
 
-_Sources : David Moore, [Guidebook to Fungi, ch. 13.9](https://davidmoore.org.uk/21st_Century_Guidebook_to_Fungi_PLATINUM/Ch13_09.htm), et une conférence de mycorhizes (voir les références)._
-
 > [!important] Pourquoi cette distinction compte au jardin 
 > 
 > Les arbres forestiers (ECM) et nos cultures (CMA) **ne partagent pas les mêmes réseaux** ([Karst et al., 2023](https://olemiss.edu/hoeksemalab/docs/Karst%20et%20al.%202023.%20Positive%20citation%20bias%20and%20overinterpreted%20results%20lead%20to%20misinformation%20on%20common%20mycorrhizal%20networks%20in%20forests-1.pdf)). Planter des forestiers dans une prairie est difficile au début : les arbres ne trouvent pas leurs champignons. Dans un verger-forêt, on pense **deux mondes** qu'on articule, par exemple par une lisière.
@@ -112,7 +113,7 @@ _Sources : David Moore, [Guidebook to Fungi, ch. 13.9](https://davidmoore.org.uk
 ## Un peu d'histoire (et d'évolution)
 
 - **1885** : le botaniste Albert Frank décrit les manchons de champignons autour des racines et comprend que ce n'est pas une maladie. Des pins plantés au 17ᵉ siècle sous les tropiques avaient pourtant refusé de pousser, faute de leurs champignons, jusqu'à ce qu'ils arrivent avec la terre des plants.
-- **400 millions d'années** : des fossiles écossais (chert de Rhynie) montrent des plantes sans racines déjà habitées par des **arbuscules**. Les racines sont apparues d'abord comme des « quais d'accueil » des champignons. Environ 10 % des plantes seulement se sont ensuite passées d'eux.
+- **400 millions d'années** : des fossiles écossais (chert de Rhynie) montrent des plantes sans racines déjà habitées par des **arbuscules**. Les racines sont apparues d'abord comme des « quais d'accueil » des champignons. Environ 10 % des plantes seulement ont évolués sans eux: c'est l'exception à la norme.
 
 ## Les champignons mycorhiziens à arbuscules
 
@@ -126,11 +127,7 @@ L'échange est simple : la plante donne **sucres et lipides** (que le champignon
 - réaction différente de la plante au **stress hydrique** selon le champignon ;
 - effets **systémiques** : la plante entière est « reprogrammée » (défenses, composition des fruits).
 
-
-
-![[Cycle du carbone.png]]
-
-Rappel : le sol contient **plus de carbone que toute la végétation et l'atmosphère réunies**. Et comme les champignons sont aérobies, du bois enfoui trop profond n'est pas dégradé.
+> _Rappel : le sol contient **plus de carbone que toute la végétation et l'atmosphère réunies**. Et comme les champignons sont aérobies, du bois enfoui trop profond n'est pas dégradé._
 
 ![[Pasted image 20261101181658.png]]
 
@@ -138,11 +135,11 @@ Rappel : le sol contient **plus de carbone que toute la végétation et l'atmosp
 
 Environ 10 % des espèces ne forment pas de mycorhizes, surtout des plantes de milieux riches ou pionniers : **Brassicacées** (chou, colza, radis, moutarde, roquette), la plupart des **Chénopodioïdées** (betterave, blette, épinard, quinoa), **Caryophyllacées**, **Polygonacées** (le sarrasin, à demi), **lupins**.
 
-Pour un jardin : une succession trop riche en ces plantes **appauvrit l'inoculum** (les spores et filaments) laissé au sol, mais ne le met pas à zéro. On compense par un couvert ou une culture hôte qui suit : dans un essai présenté en conférence, le maïs était d'autant mieux mycorhizé qu'il suivait des plantes hôtes (tournesol, avoine, maïs) plutôt qu'un chou. Un bon sujet de suivi dans un jardin. Voir : [[Rotations et mycorhizes]] _(note à créer)_.
+Pour un jardin : une succession trop riche en ces plantes **appauvrit l'inoculum** (les spores et filaments) laissé au sol, mais ne le met pas à zéro. On peut compenser par un couvert ou une culture hôte qui suit : dans un essai présenté en conférence, le maïs était d'autant mieux mycorhizé qu'il suivait des plantes hôtes (tournesol, avoine, maïs) plutôt qu'un chou. Un bon sujet de suivi dans un jardin.
 
 ## Favoriser ses propres mycorhizes plutôt que d'en acheter
 
-Le message de la conférence tient en trois mots : **couverture maximale, perturbation minimale**.
+La culture des mycorhizes tient en quelques mots: **couverture maximale, perturbation minimale**.
 
 - **Diversifier les plantes** : chaque plante encourage ses propres champignons, et une plante qui a le choix trouve ses bons partenaires. Couverts permanents, intercultures, plantes spontanées.
 - **Perturber le sol le moins possible** : les filaments ne supportent pas d'être déchirés par le labour.
@@ -154,9 +151,9 @@ Le message de la conférence tient en trois mots : **couverture maximale, pertur
 
 # III. Verger-forêt, lisières et agroforesterie
 
-Un verger-forêt mycicole combine arbres, couverts et lisières. Voici ce que l'on peut en retenir, en séparant l'établi des hypothèses.
+Un verger-forêt mycicole combine arbres, couverts et lisières. 
 
-**Ce qui est bien appuyé**
+**Ce qui est bien connu**
 
 - Les arbres d'agroforesterie classiques (noyer, rosacées…) sont des **endomycorhiziens** : ils nourrissent les mêmes champignons que les cultures, ce qui permet de les héberger entre les rangs.
 - Sous un noyer, des mesures montrent que le champignon du sol se nourrit **à la fois du noyer et du maïs**, et que le blé est plus mycorhizé près des arbres qu'à trois mètres. Le réservoir de champignons semble venir en bonne partie des **herbes spontanées** laissées sous les arbres.
@@ -191,4 +188,4 @@ Un verger-forêt mycicole combine arbres, couverts et lisières. Voici ce que l'
 
 [^1]: AGROFORÊT – AGROFORESTERIE _« Dans beaucoup de pays tropicaux, les agriculteurs savent regrouper autour de leurs villages toutes les plantes forestières qui leur sont utiles : arbres à bois ou à fruits, plantes alimentaires et médicinales, etc. L'ensemble, amélioré pendant des générations et occupant de vastes surfaces, devient une agroforêt, couvre les besoins de la population ; la vente d'une partie des récoltes donne accès aux circuits monétaires. »_ – Francis Hallé, _Plaidoyer pour l'arbre_, p. 199
 
-[^2]: > [!faq]- Paysages mycicoles > ![[paysages micycole.pdf]] > ![[ferme de manestrugeas.pdf]]
+[^2]: > [!faq]- Paysages mycicoles > ![[paysages micycole.pdf]] ![[ferme de manestrugeas.pdf]]

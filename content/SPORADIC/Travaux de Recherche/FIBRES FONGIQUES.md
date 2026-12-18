@@ -1,5 +1,9 @@
 Que faire des fibres qui restent des extraits de [[Champignons médicinaux]] une fois quelques extraits médicinaux prélevés ? Ou encore des espèces lignivores coriaces qui ne sont pas comestibles ? Tantôt de l'encre... tantôt du papier ! 
 
+> [!soutenu] Soutenu par 
+> ![[LUSH.png]] ![[charity pot.png]] ![[FDVA.png]] 
+
+
 ---
 ## Papier de polypores
 

@@ -1,4 +1,3 @@
-
 ![[LICHEN éclipse.png]]
 
 > [!quote] _Symbiose: pour une résistance minimale_, Vincent Zonca
@@ -21,3 +20,9 @@ Interview podcast (n°17) sur les Lichens, chez la [Marmotte Curieuse](https://m
 ![[Interview - Marmotte Curieuse.mp3]]
 
 ![[Planète Orange.png]]
+
+> [!soutenu] Soutenu par
+> ![[Maison de la Vallée.png]] 
+> [La Maison du Parc et de la Vallée de Luz Saint Sauveur](https://www.maisondelavallee.org/fr/)
+
+

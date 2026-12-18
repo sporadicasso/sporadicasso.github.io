@@ -2,7 +2,7 @@
 C'est la question à l'origine de notre recherche en mycorémédiation : une exploration de terrain, participative et à petite échelle, menée en Dordogne à partir de résidus agro-industriels, forestiers et de chutes de panneaux agglomérés. 
 
 > [!soutenu] Soutenu par
-> ![[footprint-coalition.webp]] ![[Antonie Gandia.webp]]
+> ![[footprint-coalition.webp]] ![[Antonie Gandia.webp]] ![[Nouvelle Aquitaine.png]]
 ---
 
 ## Premier terrain : des déchets agro-industriels aux matières vivantes
@@ -40,7 +40,7 @@ La littérature scientifique suggère que certaines espèces de pourriture blanc
 ## Ressources
 
 - [Le projet sur Experiment](https://experiment.com/projects/how-can-white-rot-fungi-transform-agro-industrial-waste)
-![[Text.pdf]]
+-![[Text.pdf]]
 - ![[XP_Facts&Figures.pdf]]
 - [[Paramètres de cultures espèces Ade.docx]]
 - [[Ingrédients courants du substrat]]
