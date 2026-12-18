@@ -46,7 +46,7 @@ Si les bûches sont enterrées près de l'horizon du sol, des champignons surgir
 > - Cohésion des particules minérales entre elles et stabilisation des agrégats.
 > - Amélioration de la nutrition des plantes par la solubilisation et le transport actif d'éléments minéraux (surtout phosphore et micro-éléments), et d'eau via les mycorhizes.
 > - Régulation de certains organismes nuisibles aux cultures (_Trichoderma_).
-> - Dégradation de certains pesticides et polluants ([[Mycorémédiation]]).
+> - Dégradation de certains pesticides et polluants ([[Travaux de Recherche/Mycorémédiation]]).
 > - Source d'alimentation pour d'autres membres de la chaîne alimentaire.
 
 ## Plantae × Fungi : en bonne compagnie

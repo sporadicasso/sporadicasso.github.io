@@ -5,7 +5,7 @@ Depuis la création de l'association en 2022, nous nous intéressons aux approch
 
 ---
 
-## [[Mycorémédiation|1. Le laboratoire · Mycorémédiation]]
+## [[Travaux de Recherche/Mycorémédiation|1. Le laboratoire · Mycorémédiation]]
 
 Que deviennent les matières que l'économie considère comme des déchets lorsqu'on les confie aux champignons ? Une exploration de terrain, participative et à petite échelle, menée en Dordogne à partir de résidus agro-industriels, forestiers et de chutes de panneaux agglomérés.
 
