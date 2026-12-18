@@ -1,7 +1,7 @@
 
 **Propagation des cultures de fungi, recherche indépendante et organisation d'évènements d'éducation populaire et de science citoyenne.**
 
-Depuis la création de l'association en 2022, nous nous intéressons aux approches qui associent l'écologie de la Fonge, la recherche indépendante et/ou la science citoyenne et l'expérimentation de terrain. Trois chantiers structurent notre travail.
+Depuis la création de l'association en 2022, nous nous intéressons aux approches qui associent l'écologie de la Fonge, la recherche indépendante et/ou la science citoyenne et l'expérimentation de terrain. Trois chantiers structurent notre travail:
 
 ---
 

@@ -22,11 +22,11 @@ Deux axes en ont découlé :
 
 - **Valoriser des biomasses saines.** Cultiver sur des substrats peu ou pas pollués pour produire matériaux, aliments et composés qui repartent dans des cycles propres : mycocompost, papier de polypore, champignons comestibles, extraits. 
 - **Explorer la mycorémédiation.** Cultiver sur des biomasses chargées en polluants (colles à base de formaldéhyde, résidus de pesticides) pour observer dans quelle mesure les champignons peuvent contribuer à leur dégradation.
-## Ce que nous cherchons à comprendre
+## Quand la lignine rencontre la chimie de synthèse
 
 La littérature scientifique suggère que certaines espèces de pourriture blanche, notamment _Trametes versicolor_ et _Phanerochaete chrysosporium_, interagissent avec des polymères aromatiques complexes et pourraient contribuer à la dégradation de résines phénol-formaldéhyde. Les mêmes enzymes oxydatives sont aussi impliquées dans la dégradation de pesticides organophosphorés, de chlorophénols et d'hydrocarbures aromatiques polycycliques.
 
-## Quand la lignine rencontre la chimie de synthèse
+
 
 
 
@@ -40,7 +40,7 @@ La littérature scientifique suggère que certaines espèces de pourriture blanc
 ## Ressources
 
 - [Le projet sur Experiment](https://experiment.com/projects/how-can-white-rot-fungi-transform-agro-industrial-waste)
-- ![[Text 1.pdf]]
+![[Text.pdf]]
 - ![[XP_Facts&Figures.pdf]]
 - [[Paramètres de cultures espèces Ade.docx]]
 - [[Ingrédients courants du substrat]]
