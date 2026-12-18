@@ -9,7 +9,9 @@ title: Sporadic
 </ul>
 </details>
 
-<div class="hero"> <div class="hero-title">SPORADIC</div> <div class="hero-subtitle">association frugale et fongique</div> </div> <div class="intro"> <img class="intro-image" src="images/image-titre.png" alt="Illustration de SPORADIC"> <div class="intro-text">
+<div class="hero"> <div class="hero-title">SPORADIC</div> <div class="hero-subtitle">association frugale et fongique</div> </div> <div class="intro"> <img class="intro-image" src="images/Accueil.png" alt="Illustration de SPORADIC"> <div class="intro-text">
+
+
 
 _Qui sommes nous?_
 

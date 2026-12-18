@@ -958,3 +958,82 @@ iframe[src*=".pdf" i] {
 //   filter: none;
 //   mix-blend-mode: normal;
 // }
+
+
+// Bandeau « Soutenu par »
+.callout[data-callout="soutenu"] {
+  --color: transparent;
+  --border: transparent;
+  --bg: transparent;
+  padding: 0;
+  margin: 1.5rem 0 2rem;
+
+  .callout-icon,
+  .callout-title {
+    display: none;
+  }
+
+  // le libellé doit sauter aux yeux
+  &::before {
+    content: "Soutenu par";
+    display: inline-block;
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 3px solid var(--secondary);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--dark);
+  }
+
+  .callout-content p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.25rem;
+    margin: 0;
+  }
+}
+
+// les visuels du bandeau, petits (règle volontairement large pour être sûre de s'appliquer)
+.callout[data-callout="soutenu"] img,
+img[src*="partenaires" i] {
+  height: 64px !important;
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  mix-blend-mode: multiply;
+}
+
+// mode sombre : pastille blanche pour la lisibilité
+:root[saved-theme="dark"] .callout[data-callout="soutenu"] img,
+:root[saved-theme="dark"] img[src*="partenaires" i] {
+  mix-blend-mode: normal;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+
+// Page d'ensemble « Travaux de Recherche »
+body[data-slug$="travaux-de-recherche/index"] {
+  .page-listing {
+    display: none;
+  }
+
+  article h2 a {
+    text-decoration: none;
+  }
+
+  article h2 a::after {
+    content: "  →";
+    color: var(--gray);
+  }
+
+  article h2 a:hover::after {
+    color: var(--secondary);
+  }
+}
+
+

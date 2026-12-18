@@ -1,6 +1,8 @@
-
+---
+draft: true
+---
 > [!figure] 
->  ![[Pasted image 20261101190622.png]] 
+>  ![[Accueil.png]] 
 >  
 >  _La partie croissante et nourricière d'un fungi existe sous la forme d'une matrice de mycélium interconnecté dans les sols, les feuilles mortes, le bois et d'autres substrats. Ces réseaux expansifs aggrègent les sols, les aèrent en créant des espaces entre les particules et filtrent l'eau._
 

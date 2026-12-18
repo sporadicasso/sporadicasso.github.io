@@ -1,10 +1,6 @@
-blog 
+_Pour les références latines, voir le Dictionnaire Gaffiot sur Lexilogos._
 
-Pour les références latines, voir le Dictionnaire Gaffiot sur Lexilogos.
-
-
-### Ressources & Références
-
+---
 Marc-André Sélosse, _L'origine du Monde: une Histoire Naturelle des Sols_
 
 David Moore, _The 21th Century Guidebook to Fungi_

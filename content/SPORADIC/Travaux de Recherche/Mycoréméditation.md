@@ -1,6 +1,8 @@
 **Que deviennent les matières que l'économie considère comme des déchets lorsqu'on les confie aux champignons ?** 
 C'est la question à l'origine de notre recherche en mycorémédiation : une exploration de terrain, participative et à petite échelle, menée en Dordogne à partir de résidus agro-industriels, forestiers et de chutes de panneaux agglomérés. 
 
+> [!soutenu] Soutenu par
+> ![[footprint-coalition.webp]] ![[Antonie Gandia.webp]]
 ---
 
 ## Premier terrain : des déchets agro-industriels aux matières vivantes

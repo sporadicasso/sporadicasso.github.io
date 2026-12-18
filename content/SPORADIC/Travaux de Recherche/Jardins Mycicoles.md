@@ -8,7 +8,7 @@ tags:
 ---
 ```
 
-> [!figure] ![[Pasted image 20261101190622.png]]
+> [!figure] ![[Accueil.png]]
 > 
 > _La partie croissante et nourricière d'un fungi existe sous la forme d'une matrice de mycélium interconnecté dans les sols, les feuilles mortes, le bois et d'autres substrats. Ces réseaux expansifs agrègent les sols, les aèrent en créant des espaces entre les particules et filtrent l'eau._  Un **jardin mycicole** cultive ce monde invisible, en lui offrant du bois à digérer, des racines à rejoindre et un sol qu'on ne retourne pas à tout bout de champ.
 
@@ -66,13 +66,11 @@ Si les bûches sont enterrées près de l'horizon du sol, des champignons surgir
 
 ## Plantae × Fungi : en bonne compagnie
 
-Quelques duos décrits en permaculture (notamment chez Paul Stamets et Peter McCoy) :
+Quelques associations décrites en permaculture (notamment chez Paul Stamets et Peter McCoy) :
 
 - **Framboisier** _Rubus idaeus_ × **Reishi** _Ganoderma lucidum_
 - **Chanvre** _Cannabis sativa_ × **Pleurote** _Pleurotus spp._
 - **Maïs** _Zea mays_ × **Strophaire** _Stropharia rugosoannulata_
-
-%% À SOURCER : pratiques rapportées, pas des essais comparatifs confirmés. Ajouter livre et page pour chacun. %%
 
 - **Plantes à racines profondes** (consoude, mélisse, bourrache) : elles remontent des oligo-éléments du sous-sol quand on les plante dans ou autour des lits, et fauchées, elles servent de couvert ou de paillage.
 - **Légumineuses** (fève, trèfle, luzerne, vesce, féverole) : plantées à l'automne, elles isolent le lit l'hiver ; au printemps, elles créent un micro-climat pour les ébauches de fructification (_primordia_), et fauchées, leurs nodosités libèrent de l'azote que les praticiens jugent bénéfique.
@@ -88,7 +86,6 @@ Quelques duos décrits en permaculture (notamment chez Paul Stamets et Peter McC
 |Substrat typique|Bûches de feuillus (chêne, châtaignier, hêtre)|Bûches ou souches de feuillus|Copeaux de feuillus, paille|Copeaux de feuillus, paille|
 |À savoir|Comestible et médicinal : riche en _umami_, vitamine D, _éritadénine_ (molécule étudiée pour le cholestérol) et _lentinane_ (β-glucane étudié pour l'immunité).|Surtout médicinal (amer : en décoction ou extrait). Ses spores pigmentées resteraient viables longtemps dans le sol.|Pousse en extérieur sur copeaux. Le genre _Stropharia_ produit des **acanthocytes**, cellules en étoile qui blessent les nématodes, vers du sol ravageurs de cultures.|Stamets rapporte, avec du mycélium de pleurote, +25 % de légumes, plus de masse racinaire et des tiges plus longues.|
 
-%% À SOURCER : spores de Ganoderma ; +25 % de Stamets (livre, espèce exacte, cadre de l'essai) ; acanthocytes du Strophaire (référence scientifique). %%
 
 > [!info]- Classification
 > 
@@ -138,15 +135,13 @@ La culture des CMA est une compétence accessible, qui peut améliorer la santé
 
 > [!quote] « Sous 1 mètre carré de prairie, il y a 9 mètres carrés de surface racinaire et 90 mètres carrés de surface mycélienne. Le champignon multiplie donc par 10 la surface d'échange des racines. [...] Un filament mycélien est capable de se développer dans des interstices minuscules, inaccessibles à la racine. »
 
-%% À SOURCER : citation sans référence dans la note d'origine (Sélosse ?). %%
-
 L'échange est simple : la plante donne **sucres et lipides** (que le champignon ne sait pas fabriquer), et reçoit **eau et minéraux** (phosphore, peu mobile dans le sol, surtout). Mais le champignon rend aussi d'autres services, mesurés surtout en laboratoire :
 
 - **protection** contre les pathogènes racinaires et contre certains excès du sol (calcium) ;
 - réaction différente de la plante au **stress hydrique** selon le champignon ;
 - effets **systémiques** : la plante entière est « reprogrammée » (défenses, composition des fruits).
 
-![[MYCOO.png]]
+
 
 ![[Cycle du carbone.png]]
 
@@ -170,10 +165,6 @@ Le message de la conférence tient en trois mots : **couverture maximale, pertur
 - **Choisir des variétés encore mycorhizables** : les variétés d'avant 1975 répondent plus souvent aux mycorhizes. Les variétés modernes ne sont pas fermées au champignon : elles poussent simplement très bien seules avec des engrais.
 - **Se méfier des inoculums du commerce** : selon l'intervenant, ils ne feraient rien dans environ 70 % des cas, les souches sont mal documentées, parfois exotiques, et la plante n'a pas le choix de son partenaire. La meilleure source reste **locale** : prélever un peu de sol de lisière ou de prairie saine, et nourrir ses propres champignons.
 
-%% À SOURCER : « 70 % des cas » est un chiffre dit à l'oral, sans étude citée dans la conférence. À présenter comme « selon l'intervenant » ou à retirer. %%
-
-Voir : [[Inoculer ou non ses mycorhizes]] _(note à créer)_.
-
 ---
 
 # III. Verger-forêt, lisières et agroforesterie
@@ -194,10 +185,6 @@ Un verger-forêt mycicole combine arbres, couverts et lisières. Voici ce que l'
 |**Eau via le bois mort et les champignons**|Les racines laissées en place transporteraient l'humidité condensée vers la parcelle|Hypothèse. Du transfert d'eau par ECM est documenté sur environ 1 m ([Warren et al., 2008](https://impact.ornl.gov/en/publications/hydraulic-redistribution-of-water-from-pinus-ponderosa-trees-to-s/)), mais pas ce scénario|
 |**Plantes et inoculums venus de milieux plus secs**|Sainfoin vivace de la Drôme et champignons adaptés à l'aridité (H. Coves)|Piste concrète pour anticiper le climat|
 |**Binôme mycorhizien + saprotrophe**|Le bois qui se décompose près des cultures amplifie la vie du sol|Plausible, au cœur d'un jardin mycicole|
-
-Voir : [[Agroforesterie et champignons]] _(note à créer)_.
-
-> [!warning] À citer avec précaution Les chiffres de H. Coves cités à l'oral (Gobi « grand comme la Belgique », « 95 % de la biodiversité dans le sol », rendements de seigle) n'ont pas de source dans ses conférences. À présenter comme « selon H. Coves ».
 
 ---
 
