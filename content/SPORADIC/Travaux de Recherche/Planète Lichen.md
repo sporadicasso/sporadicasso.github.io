@@ -14,10 +14,6 @@
 
 Interview radio à propos de la démarche, chez [Fréquence Luz](https://frequenceluz.fr/podcasts/focus/myc-horizons-une-exposition-en-creation-a-decouvrir-ce-vendredi)
 
-![[Fréquence Luz - Résidence Myc'horizons - .mp3]]
-
-Interview podcast sur les Lichens, chez la [Marmotte Curieuse](https://mbgproduction.com/la-marmotte-curieuse/)
-
-![[Interview - Marmotte Curieuse.mp3]]
+Interview podcast (n°17) sur les Lichens, chez la [Marmotte Curieuse](https://mbgproduction.com/la-marmotte-curieuse/) (n°17)
 
 ![[Planète Orange.png]]
