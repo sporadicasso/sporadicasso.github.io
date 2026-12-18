@@ -1,18 +1,3 @@
-
-```yaml
----
-title: Jardins mycicoles
-description: "Faire entrer les champignons au jardin et au verger, ceux qui digèrent le bois et ceux qui s'allient aux racines, et comprendre ce qu'ils font pour le sol, l'eau et les cultures."
-tags:
-  - mycologie
----
-```
-
-> [!figure] ![[Accueil.png]]
-> 
-> _La partie croissante et nourricière d'un fungi existe sous la forme d'une matrice de mycélium interconnecté dans les sols, les feuilles mortes, le bois et d'autres substrats. Ces réseaux expansifs agrègent les sols, les aèrent en créant des espaces entre les particules et filtrent l'eau._  Un **jardin mycicole** cultive ce monde invisible, en lui offrant du bois à digérer, des racines à rejoindre et un sol qu'on ne retourne pas à tout bout de champ.
-
-
 > [!abstract] En bref
 > 
 > - Les champignons **lignivores** (saprotrophes) transforment le bois en humus, et peuvent en prime nous nourrir.
