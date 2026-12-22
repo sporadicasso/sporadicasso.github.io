@@ -1,3 +1,4 @@
+
 ![[LICHEN éclipse.png]]
 
 > [!quote] _Symbiose: pour une résistance minimale_, Vincent Zonca

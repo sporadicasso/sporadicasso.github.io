@@ -12,7 +12,7 @@ Que deviennent les matières que l'économie considère comme des déchets lorsq
 
 Accompagner les champignons au jardin et au verger : ceux qui digèrent le bois, les lignivores, ceux qui s'allient aux racines, les mycorhiziens, et comprendre ce qu'ils font pour le sol, l'eau et les cultures.
 
-*Soutenus en 2023-2025 par divers jardins partagés, le Tiers-Lieu Ecocycle, la ferme de Manestrugeas et la région Nouvelle Aquitaine.
+*Soutenus en 2023-2025 par divers jardins partagés, le Tiers-Lieu Ecocycle, la ferme de Manestrugeas et la région Nouvelle Aquitaine.*
 
 ## [[Fibres Fongiques|3. Les ateliers fablab · Papier de polypores]]
 
